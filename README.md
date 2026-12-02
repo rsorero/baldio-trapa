@@ -15,13 +15,15 @@ A página reúne num só sítio a informação pública e a proposta entregue ao
 
 | Separador | Conteúdo |
 |---|---|
-| Visão geral | Resumo da proposta, principais conclusões e mensagem para partilhar com outros compartes (PT/EN) |
-| A proposta | Prazo, área, renda, investimento, uso do solo atual e proposto, funções (produção, conservação, proteção), calendário previsto e incoerências encontradas |
-| Perguntas | Lista de perguntas por prioridade para a assembleia, com referência aos artigos da Lei 75/2017 |
-| Lei e direitos | A proposta comparada com a Lei dos Baldios e cláusulas a exigir |
-| Mapas | Área da proposta (aproximada), área da Antarr em Carvalhais, limites de freguesia (CAOP), regime florestal, faixas de gestão de combustível e áreas ardidas |
-| Mapa de interesses | Entidades envolvidas, interesses, influência, relações e cronologia |
-| Fontes | Todas as fontes usadas, com ligações |
+| Agora | Em que ponto está o processo, a próxima reunião, o que pode fazer e as novidades |
+| A proposta | A proposta da Antarr em 5 minutos: prazo, renda, o que se planta, o que foi prometido (por escrito e em reuniões) |
+| Preocupações | Por tema (água, pastoreio, dinheiro, natureza, incêndios, 80 anos, minas e energia, processo, área): o que se sabe, o que perguntar, o que pedir no contrato |
+| Quem decide | Compartes, Junta, Assembleia de Freguesia, ICNF e Baladi; delegação; quórum; direitos nas reuniões; correções; glossário |
+| Mapas | Área da proposta (aproximada), Carvalhais, limites de freguesia, regime florestal, faixas e áreas ardidas |
+| Como ajudar | Passos práticos, carta para pedir documentos, mensagem para partilhar, folheto A4, perguntas por fase |
+| Contexto | A Antarr, Carvalhais, lições de Covas do Barroso, posições na comunidade, cronologia, mapa de interesses, fontes |
+
+Cada informação tem uma etiqueta: **Escrito** (proposta ou lei), **Dito em reunião**, **Relatado** (por quem esteve presente) ou **A nossa leitura**.
 
 ## Fontes principais
 
