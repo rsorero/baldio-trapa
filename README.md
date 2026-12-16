@@ -16,6 +16,7 @@ Cada separador e cada secção tem uma ligação direta, igual nas duas línguas
 - Ao lado de cada título há um botão de ligação 🔗: no telemóvel abre o menu de partilha; no computador copia a ligação.
 - O botão **Partilhar**, em baixo à direita, partilha a parte que está a ver por WhatsApp, Facebook ou email, ou copia a ligação.
 - A mensagem pronta em «Como ajudar» tem um botão para a enviar por WhatsApp.
+- Ao colar a ligação no WhatsApp ou no Facebook aparece uma imagem de pré-visualização ([`img/og-pt.png`](img/og-pt.png), [`img/og-en.png`](img/og-en.png)), com o contorno aproximado da área estudada.
 
 | Separador | Secções (acrescente a `…/pt/#` ou `…/en/#`) |
 |---|---|
