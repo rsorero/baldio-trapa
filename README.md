@@ -26,7 +26,7 @@ Cada separador e cada secção tem uma ligação direta, igual nas duas línguas
 | Quem decide `decides` | `path`, `who`, `delegation`, `commoner`, `quorum`, `rights`, `myths`, `glossary` |
 | Mapas `map` | |
 | Como ajudar `help` | `steps`, `letter`, `message`, `leaflet-print`, `questions`, `q-dec17`, `q-now`, `q-contract`, `q-vote` |
-| Contexto `background` | `antarr`, `baladi`, `baladi-standards`, `baladi-riodouro`, `baladi-plans`, `baladi-expect`, `carvalhais`, `covas`, `similar`, `case-montalegre`, `positions`, `timeline`, `interest`, `sources` |
+| Contexto `background` | `antarr`, `baladi`, `baladi-standards`, `baladi-riodouro`, `baladi-plans`, `baladi-expect`, `law-2026`, `law-2026-what`, `law-2026-status`, `law-2026-why`, `law-2026-trapa`, `carvalhais`, `covas`, `similar`, `case-montalegre`, `positions`, `timeline`, `interest`, `sources` |
 
 As ligações antigas (`#law`, `#checklist`, `#sources`, `#overview`, `#actors`) continuam a funcionar.
 
@@ -42,7 +42,7 @@ A página reúne num só sítio a informação pública e a proposta entregue ao
 | Quem decide | Compartes, Junta, Assembleia de Freguesia, ICNF e Baladi; delegação; quórum; direitos nas reuniões; correções; glossário |
 | Mapas | Área da proposta (aproximada), Carvalhais, limites de freguesia, regime florestal, faixas e áreas ardidas |
 | Como ajudar | Passos práticos, carta para pedir documentos, mensagem para partilhar, folheto A4 (em português e em inglês), perguntas por fase |
-| Contexto | A Antarr, a Baladi (quem é, as suas regras ao lado da proposta, Riodouro, planos), Carvalhais, lições de Covas do Barroso, casos semelhantes noutros baldios do país, posições na comunidade, cronologia, mapa de interesses, fontes |
+| Contexto | A Antarr, a Baladi (quem é, as suas regras ao lado da proposta, Riodouro, planos), a alteração de 2026 à Lei dos Baldios (o que muda, em que ponto está, porquê, o que significa para a Trapa), Carvalhais, lições de Covas do Barroso, casos semelhantes noutros baldios do país, posições na comunidade, cronologia, mapa de interesses, fontes |
 
 Cada informação tem uma etiqueta: **Escrito** (proposta ou lei), **Dito em reunião**, **Relatado** (por quem esteve presente) ou **A nossa leitura**.
 
