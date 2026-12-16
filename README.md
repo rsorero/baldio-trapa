@@ -41,7 +41,7 @@ A página reúne num só sítio a informação pública e a proposta entregue ao
 | Preocupações | Por tema (água, pastoreio, dinheiro, natureza, incêndios, 80 anos, minas e energia, processo, área): o que se sabe, o que perguntar, o que pedir no contrato |
 | Quem decide | Compartes, Junta, Assembleia de Freguesia, ICNF e Baladi; delegação; quórum; direitos nas reuniões; correções; glossário |
 | Mapas | Área da proposta (aproximada), Carvalhais, limites de freguesia, regime florestal, faixas e áreas ardidas |
-| Como ajudar | Passos práticos, carta para pedir documentos, mensagem para partilhar, folheto A4, perguntas por fase |
+| Como ajudar | Passos práticos, carta para pedir documentos, mensagem para partilhar, folheto A4 (em português e em inglês), perguntas por fase |
 | Contexto | A Antarr, Carvalhais, lições de Covas do Barroso, casos semelhantes noutros baldios do país, posições na comunidade, cronologia, mapa de interesses, fontes |
 
 Cada informação tem uma etiqueta: **Escrito** (proposta ou lei), **Dito em reunião**, **Relatado** (por quem esteve presente) ou **A nossa leitura**.
