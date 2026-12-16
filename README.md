@@ -7,7 +7,27 @@ Página informativa para os compartes do **Baldio de Santa Cruz da Trapa** (São
 - Português: https://rsorero.github.io/baldio-trapa/pt/
 - English: https://rsorero.github.io/baldio-trapa/en/
 
-Cada página tem um botão para mudar de língua no mesmo separador. Os separadores também têm ligação direta, por exemplo `…/pt/#law` ou `…/en/#checklist`.
+Cada página tem um botão para mudar de língua, que mantém a mesma secção.
+
+### Ligações diretas e partilha
+
+Cada separador e cada secção tem uma ligação direta, igual nas duas línguas (só muda `/pt/` ou `/en/`). Por exemplo, https://rsorero.github.io/baldio-trapa/pt/#delegation abre o separador «Quem decide» na secção sobre a delegação.
+
+- Ao lado de cada título há um botão de ligação 🔗: no telemóvel abre o menu de partilha; no computador copia a ligação.
+- O botão **Partilhar**, em baixo à direita, partilha a parte que está a ver por WhatsApp, Facebook ou email, ou copia a ligação.
+- A mensagem pronta em «Como ajudar» tem um botão para a enviar por WhatsApp.
+
+| Separador | Secções (acrescente a `…/pt/#` ou `…/en/#`) |
+|---|---|
+| Agora `now` | `status`, `todo`, `numbers`, `news`, `labels` |
+| A proposta `proposal` | `qa-antarr`, `qa-what`, `qa-term`, `qa-money`, `qa-planting`, `qa-where`, `planting`, `promised`, `supporters` |
+| Preocupações `concerns` | `t-water`, `t-grazing`, `t-money`, `t-nature`, `t-fire`, `t-term`, `t-mining`, `t-process`, `t-scope` |
+| Quem decide `decides` | `path`, `who`, `delegation`, `commoner`, `quorum`, `rights`, `myths`, `glossary` |
+| Mapas `map` | |
+| Como ajudar `help` | `steps`, `letter`, `message`, `leaflet-print`, `questions`, `q-dec17`, `q-now`, `q-contract`, `q-vote` |
+| Contexto `background` | `antarr`, `carvalhais`, `covas`, `similar`, `case-montalegre`, `positions`, `timeline`, `interest`, `sources` |
+
+As ligações antigas (`#law`, `#checklist`, `#sources`, `#overview`, `#actors`) continuam a funcionar.
 
 A página reúne num só sítio a informação pública e a proposta entregue aos compartes, para que cada um possa decidir informado. Não toma posição a favor ou contra.
 
@@ -42,7 +62,7 @@ A lista completa, com ligações, está no separador **Fontes** da página.
 - **Área da Antarr em Carvalhais:** traçada a partir do mapa publicado pela Antarr (1 out. 2026).
 - Os ficheiros em [`data/`](data/) contêm estes dois contornos aproximados em GeoJSON (WGS84).
 - As posições no mapa de interesses e as posições atribuídas às entidades são análises, não declarações das partes.
-- **Visitas:** a página conta visitas de forma anónima com [GoatCounter](https://www.goatcounter.com/) (sem cookies e sem dados pessoais), incluindo os separadores abertos.
+- **Visitas:** a página conta visitas de forma anónima com [GoatCounter](https://www.goatcounter.com/) (sem cookies e sem dados pessoais), incluindo os separadores e secções abertos e os cliques nos botões de partilha.
 - **Isto não é aconselhamento jurídico.** Para decisões, consulte a Baladi (Federação Nacional dos Baldios) ou um advogado.
 
 ## Correções
