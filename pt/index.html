@@ -2008,7 +2008,10 @@ function copyText(txt){
   return new Promise((ok,no)=>{ const ta=document.createElement("textarea"); ta.value=txt; ta.setAttribute("readonly",""); ta.style.position="fixed"; ta.style.opacity="0"; document.body.appendChild(ta); ta.select();
     try{ document.execCommand("copy")?ok():no(); }catch(e){ no(e); } ta.remove(); });
 }
-function shareData(hash,label){ const url=pageUrl(hash); const title=label?label+" · "+SH.text:SH.text; return {url,title,text:title}; }
+// sections with their own link preview; filled in at publish time by tools/build_site.py
+const SHARE_PAGES=[];
+function shareUrl(hash){ return SHARE_PAGES.includes(hash)?new URL("s/"+hash+"/",pageUrl("")).href:pageUrl(hash); }
+function shareData(hash,label){ const url=shareUrl(hash); const title=label?label+" · "+SH.text:SH.text; return {url,title,text:title}; }
 // link button on every section heading
 document.querySelectorAll(".sheet h2, .sheet h3").forEach(h=>{
   if(h.closest(".lf,template")) return;
