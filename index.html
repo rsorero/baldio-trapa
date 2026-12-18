@@ -25,6 +25,8 @@
   var lang="pt";
   try{ var l=(navigator.languages&&navigator.languages[0])||navigator.language||""; if(l && l.toLowerCase().indexOf("pt")!==0) lang="en"; }catch(e){}
   var h=""; try{ h=location.hash||""; }catch(e){}
+  // Count the arrival with its original referrer (WhatsApp, Facebook…), which the redirect would otherwise hide. Anonymous, no cookies.
+  try{ if(!navigator.webdriver && navigator.sendBeacon) navigator.sendBeacon("https://baldio-trapa.goatcounter.com/count?e=true&p="+encodeURIComponent("open-link/"+lang+"/"+h.slice(1))+"&t="+encodeURIComponent("Link: main page")+"&r="+encodeURIComponent(document.referrer)+"&rnd="+Math.random().toString(36).slice(2)); }catch(e){}
   location.replace(lang+"/"+h);
 })();
 </script>
