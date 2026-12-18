@@ -27,6 +27,8 @@ Cada separador e cada secção tem uma ligação direta, igual nas duas línguas
 | O que posso fazer `help` | `steps`, `letter`, `message`, `leaflet-print`, `questions`, `q-dec17`, `q-now`, `q-contract`, `q-vote` |
 | Referência `reference` | `law-2026`, `law-2026-what`, `law-2026-status`, `law-2026-why`, `law-2026-trapa`, `covas`, `similar`, `case-montalegre`, `glossary`, `timeline`, `sources`; cada fonte com código `src-S1`, `src-S2`, … |
 
+Página à parte: `pt/law-2026.html` e `en/law-2026.html`, o dossiê completo sobre a alteração de 2026 à Lei dos Baldios. Secções: `in-short`, `law-text`, `story`, `vote`, `why`, `next`, `region`, `trapa`, `ask`, `gaps`, `brief-sources`.
+
 As ligações antigas (`#law`, `#checklist`, `#sources`, `#overview`, `#actors`, `#map`, `#background`) continuam a funcionar.
 
 A página reúne num só sítio a informação pública e a proposta entregue aos compartes, para que cada um possa decidir informado. Não toma posição a favor ou contra.
@@ -40,7 +42,7 @@ A página reúne num só sítio a informação pública e a proposta entregue ao
 | O que significa para mim | Por tema (água, pastoreio, dinheiro, natureza, incêndios, 80 anos, minas e energia, processo, área): o que se sabe, o que perguntar, o que pedir no contrato |
 | Quem decide | Compartes, Junta, Assembleia de Freguesia, ICNF e Baladi; delegação; quórum; direitos nas reuniões; correções; posições na comunidade; a Baladi em detalhe; mapa de interesses |
 | O que posso fazer | Passos práticos, carta para pedir documentos, mensagem para partilhar, folheto A4 (em português e em inglês), perguntas por fase |
-| Referência | A alteração de 2026 à Lei dos Baldios, Covas do Barroso, casos semelhantes noutros baldios do país, glossário, cronologia, fontes |
+| Referência | A alteração de 2026 à Lei dos Baldios (com um dossiê completo à parte), Covas do Barroso, casos semelhantes noutros baldios do país, glossário, cronologia, fontes |
 
 Cada informação tem uma etiqueta: **Escrito** (proposta ou lei), **Dito em reunião**, **Relatado** (por quem esteve presente) ou **A nossa leitura**.
 
