@@ -30,6 +30,8 @@ Cada separador e cada secção tem uma ligação direta, igual nas duas línguas
 
 As ligações antigas (`#law`, `#checklist`, `#sources`, `#overview`, `#actors`) continuam a funcionar.
 
+Página à parte: `pt/law-2026.html` e `en/law-2026.html`, o dossiê completo sobre a alteração de 2026 à Lei dos Baldios. Secções: `in-short`, `law-text`, `story`, `vote`, `why`, `next`, `region`, `trapa`, `ask`, `gaps`, `brief-sources`.
+
 A página reúne num só sítio a informação pública e a proposta entregue aos compartes, para que cada um possa decidir informado. Não toma posição a favor ou contra.
 
 ## O que contém
@@ -42,7 +44,7 @@ A página reúne num só sítio a informação pública e a proposta entregue ao
 | Quem decide | Compartes, Junta, Assembleia de Freguesia, ICNF e Baladi; delegação; quórum; direitos nas reuniões; correções; glossário |
 | Mapas | Área da proposta (aproximada), Carvalhais, limites de freguesia, regime florestal, faixas e áreas ardidas |
 | Como ajudar | Passos práticos, carta para pedir documentos, mensagem para partilhar, folheto A4 (em português e em inglês), perguntas por fase |
-| Contexto | A Antarr (e a Efanor, com os projetos florestais do grupo Sonae), a cadeia do dinheiro, da terra, da madeira e dos créditos, a Baladi (quem é, as suas regras ao lado da proposta, Riodouro, planos), a alteração de 2026 à Lei dos Baldios (o que muda, em que ponto está, porquê, o que significa para a Trapa), Carvalhais, lições de Covas do Barroso, casos semelhantes noutros baldios do país, posições na comunidade, cronologia, mapa de interesses, fontes |
+| Contexto | A Antarr (e a Efanor, com os projetos florestais do grupo Sonae), a cadeia do dinheiro, da terra, da madeira e dos créditos, a Baladi (quem é, as suas regras ao lado da proposta, Riodouro, planos), a alteração de 2026 à Lei dos Baldios (o que muda, em que ponto está, porquê, o que significa para a Trapa, com um dossiê completo à parte), Carvalhais, lições de Covas do Barroso, casos semelhantes noutros baldios do país, posições na comunidade, cronologia, mapa de interesses, fontes |
 
 Cada informação tem uma etiqueta: **Escrito** (proposta ou lei), **Dito em reunião**, **Relatado** (por quem esteve presente) ou **A nossa leitura**.
 
