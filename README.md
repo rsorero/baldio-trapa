@@ -15,20 +15,19 @@ Cada separador e cada secção tem uma ligação direta, igual nas duas línguas
 
 - Ao lado de cada título há um botão de ligação 🔗: no telemóvel abre o menu de partilha; no computador copia a ligação.
 - O botão **Partilhar**, em baixo à direita, partilha a parte que está a ver por WhatsApp, Facebook ou email, ou copia a ligação.
-- A mensagem pronta em «Como ajudar» tem um botão para a enviar por WhatsApp.
+- A mensagem pronta em «O que posso fazer» tem um botão para a enviar por WhatsApp.
 - Ao colar a ligação no WhatsApp ou no Facebook aparece uma imagem de pré-visualização ([`img/og-pt.png`](img/og-pt.png), [`img/og-en.png`](img/og-en.png)), com o contorno aproximado da área estudada.
 
 | Separador | Secções (acrescente a `…/pt/#` ou `…/en/#`) |
 |---|---|
 | Agora `now` | `status`, `todo`, `numbers`, `news`, `labels` |
-| A proposta `proposal` | `qa-antarr`, `qa-what`, `qa-term`, `qa-money`, `qa-planting`, `qa-where`, `planting`, `promised`, `supporters` |
-| Preocupações `concerns` | `t-water`, `t-grazing`, `t-money`, `t-nature`, `t-fire`, `t-term`, `t-mining`, `t-process`, `t-scope` |
-| Quem decide `decides` | `path`, `who`, `delegation`, `commoner`, `quorum`, `rights`, `myths`, `glossary` |
-| Mapas `map` | |
-| Como ajudar `help` | `steps`, `letter`, `message`, `leaflet-print`, `questions`, `q-dec17`, `q-now`, `q-contract`, `q-vote` |
-| Contexto `background` | `antarr`, `baladi`, `baladi-standards`, `baladi-riodouro`, `baladi-plans`, `baladi-expect`, `law-2026`, `law-2026-what`, `law-2026-status`, `law-2026-why`, `law-2026-trapa`, `carvalhais`, `covas`, `similar`, `case-montalegre`, `positions`, `timeline`, `interest`, `sources`; grupos `g-who`, `g-rules`, `g-elsewhere`, `g-history`; cada fonte com código `src-S1`, `src-S2`, … |
+| O que é proposto `proposal` | `qa-antarr`, `qa-what`, `qa-term`, `qa-money`, `qa-planting`, `qa-where`, `planting`, `promised`, `supporters`, `antarr`, `carvalhais`, `map` |
+| O que significa para mim `concerns` | `t-water`, `t-grazing`, `t-money`, `t-nature`, `t-fire`, `t-term`, `t-mining`, `t-process`, `t-scope` |
+| Quem decide `decides` | `path`, `who`, `delegation`, `commoner`, `quorum`, `rights`, `myths`, `positions`, `baladi`, `baladi-standards`, `baladi-riodouro`, `baladi-plans`, `baladi-expect`, `interest` |
+| O que posso fazer `help` | `steps`, `letter`, `message`, `leaflet-print`, `questions`, `q-dec17`, `q-now`, `q-contract`, `q-vote` |
+| Referência `reference` | `law-2026`, `law-2026-what`, `law-2026-status`, `law-2026-why`, `law-2026-trapa`, `covas`, `similar`, `case-montalegre`, `glossary`, `timeline`, `sources`; cada fonte com código `src-S1`, `src-S2`, … |
 
-As ligações antigas (`#law`, `#checklist`, `#sources`, `#overview`, `#actors`) continuam a funcionar.
+As ligações antigas (`#law`, `#checklist`, `#sources`, `#overview`, `#actors`, `#map`, `#background`) continuam a funcionar.
 
 A página reúne num só sítio a informação pública e a proposta entregue aos compartes, para que cada um possa decidir informado. Não toma posição a favor ou contra.
 
@@ -37,12 +36,11 @@ A página reúne num só sítio a informação pública e a proposta entregue ao
 | Separador | Conteúdo |
 |---|---|
 | Agora | Em que ponto está o processo, a próxima reunião, o que pode fazer e as novidades |
-| A proposta | A proposta da Antarr em 5 minutos: prazo, renda, o que se planta, o que foi prometido (por escrito e em reuniões) |
-| Preocupações | Por tema (água, pastoreio, dinheiro, natureza, incêndios, 80 anos, minas e energia, processo, área): o que se sabe, o que perguntar, o que pedir no contrato |
-| Quem decide | Compartes, Junta, Assembleia de Freguesia, ICNF e Baladi; delegação; quórum; direitos nas reuniões; correções; glossário |
-| Mapas | Área da proposta (aproximada), Carvalhais, limites de freguesia, regime florestal, faixas e áreas ardidas |
-| Como ajudar | Passos práticos, carta para pedir documentos, mensagem para partilhar, folheto A4 (em português e em inglês), perguntas por fase |
-| Contexto | Um índice no topo e quatro grupos. Quem está envolvido: a Antarr, a Baladi (quem é, as suas regras ao lado da proposta, Riodouro, planos), posições na comunidade, mapa de interesses. As regras: a alteração de 2026 à Lei dos Baldios (o que muda, em que ponto está, porquê, o que significa para a Trapa). O que aconteceu noutros sítios: Carvalhais, Covas do Barroso, casos semelhantes. Como chegámos aqui: uma só cronologia e uma só lista de fontes |
+| O que é proposto | A proposta da Antarr em 5 minutos: prazo, renda, o que se planta, o que foi prometido (por escrito e em reuniões); quem é a Antarr; Carvalhais; mapas (área aproximada da proposta, limites de freguesia, regime florestal, faixas e áreas ardidas) |
+| O que significa para mim | Por tema (água, pastoreio, dinheiro, natureza, incêndios, 80 anos, minas e energia, processo, área): o que se sabe, o que perguntar, o que pedir no contrato |
+| Quem decide | Compartes, Junta, Assembleia de Freguesia, ICNF e Baladi; delegação; quórum; direitos nas reuniões; correções; posições na comunidade; a Baladi em detalhe; mapa de interesses |
+| O que posso fazer | Passos práticos, carta para pedir documentos, mensagem para partilhar, folheto A4 (em português e em inglês), perguntas por fase |
+| Referência | A alteração de 2026 à Lei dos Baldios, Covas do Barroso, casos semelhantes noutros baldios do país, glossário, cronologia, fontes |
 
 Cada informação tem uma etiqueta: **Escrito** (proposta ou lei), **Dito em reunião**, **Relatado** (por quem esteve presente) ou **A nossa leitura**.
 
