@@ -21,9 +21,9 @@ Cada separador e cada secção tem uma ligação direta, igual nas duas línguas
 | Separador | Secções (acrescente a `…/pt/#` ou `…/en/#`) |
 |---|---|
 | Agora `now` | `status`, `todo`, `numbers`, `news`, `labels` |
-| O que é proposto `proposal` | `qa-antarr`, `qa-what`, `qa-term`, `qa-money`, `qa-planting`, `qa-where`, `planting`, `promised`, `supporters`, `antarr`, `carvalhais`, `map` |
+| O que é proposto `proposal` | `qa-antarr`, `qa-what`, `qa-term`, `qa-money`, `qa-planting`, `qa-where`, `planting`, `promised`, `supporters`, `antarr`, `antarr-efanor`, `carvalhais`, `map` |
 | O que significa para mim `concerns` | `t-water`, `t-grazing`, `t-money`, `t-nature`, `t-fire`, `t-term`, `t-mining`, `t-process`, `t-scope` |
-| Quem decide `decides` | `path`, `who`, `delegation`, `commoner`, `quorum`, `rights`, `myths`, `positions`, `baladi`, `baladi-standards`, `baladi-riodouro`, `baladi-plans`, `baladi-expect`, `interest` |
+| Quem decide `decides` | `path`, `who`, `delegation`, `commoner`, `quorum`, `rights`, `myths`, `positions`, `baladi`, `baladi-standards`, `baladi-riodouro`, `baladi-plans`, `baladi-expect`, `chain`, `chain-gaps`, `interest` |
 | O que posso fazer `help` | `steps`, `letter`, `message`, `leaflet-print`, `questions`, `q-dec17`, `q-now`, `q-contract`, `q-vote` |
 | Referência `reference` | `law-2026`, `law-2026-what`, `law-2026-status`, `law-2026-why`, `law-2026-trapa`, `covas`, `similar`, `case-montalegre`, `glossary`, `timeline`, `sources`; cada fonte com código `src-S1`, `src-S2`, … |
 
@@ -38,9 +38,9 @@ A página reúne num só sítio a informação pública e a proposta entregue ao
 | Separador | Conteúdo |
 |---|---|
 | Agora | Em que ponto está o processo, a próxima reunião, o que pode fazer e as novidades |
-| O que é proposto | A proposta da Antarr em 5 minutos: prazo, renda, o que se planta, o que foi prometido (por escrito e em reuniões); quem é a Antarr; Carvalhais; mapas (área aproximada da proposta, limites de freguesia, regime florestal, faixas e áreas ardidas) |
+| O que é proposto | A proposta da Antarr em 5 minutos: prazo, renda, o que se planta, o que foi prometido (por escrito e em reuniões); quem é a Antarr (e a Efanor, com os projetos florestais do grupo Sonae); Carvalhais; mapas (área aproximada da proposta, limites de freguesia, regime florestal, faixas e áreas ardidas) |
 | O que significa para mim | Por tema (água, pastoreio, dinheiro, natureza, incêndios, 80 anos, minas e energia, processo, área): o que se sabe, o que perguntar, o que pedir no contrato |
-| Quem decide | Compartes, Junta, Assembleia de Freguesia, ICNF e Baladi; delegação; quórum; direitos nas reuniões; correções; posições na comunidade; a Baladi em detalhe; mapa de interesses |
+| Quem decide | Compartes, Junta, Assembleia de Freguesia, ICNF e Baladi; delegação; quórum; direitos nas reuniões; correções; posições na comunidade; a Baladi em detalhe; a cadeia do dinheiro, da terra, da madeira e dos créditos; mapa de interesses |
 | O que posso fazer | Passos práticos, carta para pedir documentos, mensagem para partilhar, folheto A4 (em português e em inglês), perguntas por fase |
 | Referência | A alteração de 2026 à Lei dos Baldios (com um dossiê completo à parte), Covas do Barroso, casos semelhantes noutros baldios do país, glossário, cronologia, fontes |
 
