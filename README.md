@@ -25,7 +25,7 @@ Cada separador e cada secção tem uma ligação direta, igual nas duas línguas
 | O que significa para mim `concerns` | `t-water`, `t-grazing`, `t-money`, `t-nature`, `t-fire`, `t-term`, `t-mining`, `t-process`, `t-scope` |
 | Quem decide `decides` | `path`, `who`, `delegation`, `commoner`, `quorum`, `rights`, `myths`, `positions`, `baladi`, `baladi-standards`, `baladi-riodouro`, `baladi-plans`, `baladi-expect`, `chain`, `chain-gaps`, `interest` |
 | O que posso fazer `help` | `steps`, `letter`, `message`, `leaflet-print`, `questions`, `q-dec17`, `q-now`, `q-contract`, `q-vote` |
-| Referência `reference` | `law-2026`, `law-2026-what`, `law-2026-status`, `law-2026-why`, `law-2026-trapa`, `covas`, `similar`, `case-montalegre`, `glossary`, `timeline`, `sources`; cada fonte com código `src-S1`, `src-S2`, … |
+| Referência `reference` | `law-2026`, `law-2026-what`, `law-2026-status`, `law-2026-why`, `law-2026-trapa`, `covas`, `similar`, `case-montalegre`, `glossary`, `timeline`, `sources`; cada fonte com código `src-S1`, `src-S2`, …; cada termo do glossário `gl-ata`, `gl-cessao`, `gl-quorum`, … |
 
 Página à parte: `pt/law-2026.html` e `en/law-2026.html`, o dossiê completo sobre a alteração de 2026 à Lei dos Baldios. Secções: `in-short`, `law-text`, `story`, `vote`, `why`, `next`, `region`, `trapa`, `ask`, `gaps`, `brief-sources`.
 
