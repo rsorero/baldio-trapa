@@ -27,6 +27,16 @@ Cada separador e cada secção tem uma ligação direta, igual nas duas línguas
 | O que posso fazer `help` | `steps`, `letter`, `message`, `leaflet-print`, `questions`, `q-dec17`, `q-now`, `q-contract`, `q-vote` |
 | Referência `reference` | `law-2026`, `law-2026-what`, `law-2026-status`, `law-2026-why`, `law-2026-trapa`, `covas`, `similar`, `case-montalegre`, `glossary`, `timeline`, `sources`; cada fonte com código `src-S1`, `src-S2`, …; cada termo do glossário `gl-ata`, `gl-cessao`, `gl-quorum`, … |
 
+### Ligações com pré-visualização própria
+
+O WhatsApp e o Facebook não veem a parte da ligação a seguir ao `#`, por isso uma ligação como `…/pt/#convene` mostra sempre a pré-visualização da página principal. Para os seis separadores e para algumas secções há uma ligação de partilha, com título e descrição próprios, que abre logo o sítio certo:
+
+- `…/pt/s/convene/` em vez de `…/pt/#convene` (e o mesmo em `/en/`).
+- Separadores: `now`, `proposal`, `concerns`, `decides`, `help`, `reference`. Secções: `convene`, `letter`, `delegation`, `questions`, `map`, `law-2026`.
+- Os botões de partilha usam estas ligações quando existem; nas outras secções continuam a usar o `#`.
+
+Estas páginas não estão no repositório. São criadas ao publicar por [`tools/build_site.py`](tools/build_site.py), a partir dos títulos e textos da página. Para acrescentar uma secção, junte o seu código a `SECTIONS` nesse ficheiro. Para ver o resultado localmente: `python3 tools/build_site.py PASTA_NOVA`.
+
 Página à parte: `pt/law-2026.html` e `en/law-2026.html`, o dossiê completo sobre a alteração de 2026 à Lei dos Baldios. Secções: `in-short`, `law-text`, `story`, `vote`, `why`, `next`, `region`, `trapa`, `ask`, `gaps`, `brief-sources`.
 
 As ligações antigas (`#law`, `#checklist`, `#sources`, `#overview`, `#actors`, `#map`, `#background`) continuam a funcionar.
