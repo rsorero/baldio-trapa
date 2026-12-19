@@ -159,6 +159,8 @@ def share_page(lang, meta, page, base_url):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>{e(page['title'])} · {e(site)}</title>
+<link rel="icon" href="../../../favicon.ico" sizes="48x48">
+<link rel="icon" href="../../../img/favicon.svg" type="image/svg+xml">
 <meta name="description" content="{e(page['description'])}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="{e(page['title'])} · {e(site)}">

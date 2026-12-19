@@ -17,6 +17,7 @@ Cada separador e cada secção tem uma ligação direta, igual nas duas línguas
 - O botão **Partilhar**, em baixo à direita, partilha a parte que está a ver por WhatsApp, Facebook ou email, ou copia a ligação.
 - A mensagem pronta em «O que posso fazer» tem um botão para a enviar por WhatsApp.
 - Ao colar a ligação no WhatsApp ou no Facebook aparece uma imagem de pré-visualização ([`img/og-pt.png`](img/og-pt.png), [`img/og-en.png`](img/og-en.png)), com o contorno aproximado da área estudada.
+- O ícone do separador do navegador ([`img/favicon.svg`](img/favicon.svg), com cópias em [`favicon.ico`](favicon.ico) e [`img/apple-touch-icon.png`](img/apple-touch-icon.png)) usa o mesmo contorno, em branco sobre verde.
 
 | Separador | Secções (acrescente a `…/pt/#` ou `…/en/#`) |
 |---|---|
