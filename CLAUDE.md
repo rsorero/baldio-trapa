@@ -15,6 +15,7 @@ Before committing, check that both files changed and that the change reads natur
 
 - Section ids are the same in both languages (for example `#delegation`, `#q-dec17`), so direct links survive the language switch. Don't rename them; they are listed in the README.
 - Share pages (`/pt/s/convene/`, `/en/s/convene/`, …) give sections their own link preview. `tools/build_site.py` generates them when the site is published; never commit them. The section list is `SECTIONS` in that script. If a listed id disappears from a page, the build stops and the site keeps its previous version.
+- Every tab has a row of index tags under its title (`<nav class="jump noprint">`), one tag per section heading, in page order. When you add, remove, rename or reorder a section on any tab, update that tab's tags in both languages in the same commit. Before committing, run `python3 tools/check_index_tags.py`; it lists any section without a tag and any tag without a section.
 - Keep the line `const SHARE_PAGES=[];` in both pages as it is. The build fills it in.
 - Each leaflet must print on one A4 page. Check by printing to PDF (body class `print-leaflet` or `print-leaflet-alt`, print media) and counting pages.
 - Each piece of information carries a label: Escrito/Written, Dito em reunião/Said at a meeting, Relatado/Reported, A nossa leitura/Our reading. The site takes no position for or against the proposal.
