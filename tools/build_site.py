@@ -150,6 +150,8 @@ def share_page(lang, meta, page, base_url):
     target = f"../../#{page['anchor']}"
     # og:url must be this page: Facebook reads the preview from whatever og:url names.
     # The redirect is a script, which preview crawlers ignore; noscript covers browsers without it.
+    # Before it, a beacon counts the opened link as a GoatCounter event with its original referrer
+    # (anonymous, no cookies); the redirect would otherwise hide where the reader came from.
     return f"""<!doctype html>
 <html lang="{lang}">
 <head>
@@ -169,7 +171,10 @@ def share_page(lang, meta, page, base_url):
 <meta property="og:image:height" content="{e(meta['og:image:height'])}">
 <meta property="og:image:alt" content="{e(meta['og:image:alt'])}">
 <meta name="twitter:card" content="summary_large_image">
-<script>location.replace("{target}")</script>
+<script>
+try{{ if(!navigator.webdriver && navigator.sendBeacon) navigator.sendBeacon("https://baldio-trapa.goatcounter.com/count?e=true&p="+encodeURIComponent("open-link/{lang}/{page['anchor']}")+"&t="+encodeURIComponent("Link: {lang}/{page['anchor']}")+"&r="+encodeURIComponent(document.referrer)+"&rnd="+Math.random().toString(36).slice(2)); }}catch(e){{}}
+location.replace("{target}");
+</script>
 <noscript><meta http-equiv="refresh" content="0; url={target}"></noscript>
 </head>
 <body><p><a href="{target}">{e(page['title'])}</a></p></body>
