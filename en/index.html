@@ -2052,9 +2052,9 @@ function placePop(el){ const pop=document.getElementById("pop"); if(el) popAt=el
 (()=>{ const SRC="../img/calouste.gif"; let t=null;
   const stop=()=>{ clearTimeout(t); t=null; };
   function egg(c){ t=null; const pop=document.getElementById("pop"); if(!c.isConnected||(pop.contains(c)&&pop.hidden)) return;
-    if(!pop.contains(c)){ pop.innerHTML="<b>"+c.closest("dt").innerHTML+"</b>"; placePop(c); }
     if(pop.querySelector("img")) return;
-    const img=new Image(389,431); img.alt="Calouste Gulbenkian as a child"; img.onload=()=>placePop(); img.src=SRC; pop.appendChild(img); pop.hidden=false; placePop(pop.contains(c)?null:c); }
+    const inPop=pop.contains(c); pop.innerHTML="<b>Calouste Gulbenkian at age three</b>";
+    const img=new Image(389,431); img.alt="Calouste Gulbenkian at age three"; img.onload=()=>placePop(); img.src=SRC; pop.appendChild(img); pop.hidden=false; placePop(inPop?null:c); }
   const inside=(c,n)=>n&&c.contains(n);
   document.addEventListener("pointerover",e=>{ const c=e.target.closest&&e.target.closest(".cg"); if(!c||t||inside(c,e.relatedTarget)) return; new Image().src=SRC; t=setTimeout(()=>egg(c),3000); });
   document.addEventListener("pointerout",e=>{ const c=e.target.closest&&e.target.closest(".cg"); if(c&&e.pointerType==="mouse"&&!inside(c,e.relatedTarget)) stop(); });
@@ -2063,7 +2063,7 @@ function placePop(el){ const pop=document.getElementById("pop"); if(el) popAt=el
   document.addEventListener("contextmenu",e=>{ if(e.target.closest&&e.target.closest(".cg")) e.preventDefault(); });
 })();
 document.addEventListener("click",e=>{
-  if(e.target.closest(".cg")&&document.querySelector("#pop img")) return;
+  if((e.target.closest(".cg")||e.target.closest("#pop"))&&document.querySelector("#pop img")) return;
   const g=e.ctrlKey||e.metaKey||e.shiftKey?null:e.target.closest("a.g"); const pop=document.getElementById("pop");
   if(g){ const d=GLOSS[g.dataset.g]; if(!d) return; e.preventDefault(); pop.innerHTML="<b>"+d.w.replace("Calouste Gulbenkian",'<span class="cg">$&</span>')+"</b>"+d.d+'<a href="#gl-'+g.dataset.g+'">See in the glossary</a>'; pop.hidden=false;
     placePop(g); e.stopPropagation(); if(!e.detail) pop.querySelector("a").focus({preventScroll:true}); return; }
