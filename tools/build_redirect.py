@@ -29,6 +29,9 @@ PAGE = f"""<!DOCTYPE html>
 (function () {{
   var p = location.pathname;
   if (p.indexOf("{OLD_PREFIX}") === 0) p = p.slice({len(OLD_PREFIX)});
+  // Count the old link as a GoatCounter event with its original referrer, which the
+  // redirect would otherwise replace with this page. Anonymous, no cookies.
+  try {{ if (!navigator.webdriver && navigator.sendBeacon) navigator.sendBeacon("https://baldio-trapa.goatcounter.com/count?e=true&p=" + encodeURIComponent("old-link" + (p || "/") + location.hash) + "&t=" + encodeURIComponent("Old address") + "&r=" + encodeURIComponent(document.referrer) + "&rnd=" + Math.random().toString(36).slice(2)); }} catch (e) {{}}
   location.replace("{NEW_URL}" + (p || "/") + location.search + location.hash);
 }})();
 </script>
