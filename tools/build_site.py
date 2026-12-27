@@ -21,7 +21,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LANGS = ("pt", "en")
-BASE_URL = "https://rsorero.github.io/baldio-trapa/"
+BASE_URL = "https://baldio-trapa.pages.dev/"
 
 # The six tabs always get a share page. Add a section id here to give it one too.
 SECTIONS = ["convene", "letter", "delegation", "questions", "map", "law-2026"]

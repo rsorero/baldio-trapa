@@ -19,4 +19,4 @@ Before committing, check that both files changed and that the change reads natur
 - Keep the line `const SHARE_PAGES=[];` in both pages as it is. The build fills it in.
 - Each leaflet must print on one A4 page. Check by printing to PDF (body class `print-leaflet` or `print-leaflet-alt`, print media) and counting pages.
 - Each piece of information carries a label: Escrito/Written, Dito em reunião/Said at a meeting, Relatado/Reported, A nossa leitura/Our reading. The site takes no position for or against the proposal.
-- After merging to `main`, check the published site at https://rsorero.github.io/baldio-trapa/ (GitHub Pages takes about a minute).
+- After merging to `main`, check the published site at https://baldio-trapa.pages.dev/ (Cloudflare Pages takes a minute or two). Cloudflare also builds a preview of every other branch at `https://<branch>.baldio-trapa.pages.dev/`.
