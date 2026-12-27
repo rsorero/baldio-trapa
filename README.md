@@ -9,6 +9,8 @@ Página informativa para os compartes do **Baldio de Santa Cruz da Trapa** (São
 
 Cada página tem um botão para mudar de língua, que mantém a mesma secção.
 
+O botão **Procurar** (lupa, na barra dos separadores; atalho `/` ou Ctrl+K) procura um tema em todos os separadores, com ou sem acentos, e abre a secção certa com as palavras destacadas.
+
 ### Ligações diretas e partilha
 
 Cada separador e cada secção tem uma ligação direta, igual nas duas línguas (só muda `/pt/` ou `/en/`). Por exemplo, https://rsorero.github.io/baldio-trapa/pt/#delegation abre o separador «Quem decide» na secção sobre a delegação.
