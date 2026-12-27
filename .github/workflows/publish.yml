@@ -1,4 +1,4 @@
-name: Publish site
+name: Redirect the old address
 
 on:
   push:
@@ -22,8 +22,10 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
-      - name: Build the site and its share pages
-        run: python3 tools/build_site.py _site
+      # The site itself is published by Cloudflare Pages (baldio-trapa.pages.dev).
+      # GitHub Pages now only sends the old rsorero.github.io links there.
+      - name: Build the redirect pages
+        run: python3 tools/build_redirect.py _site
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:

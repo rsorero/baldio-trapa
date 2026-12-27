@@ -2,10 +2,10 @@
 
 Página informativa para os compartes do **Baldio de Santa Cruz da Trapa** (São Pedro do Sul, Viseu) sobre a proposta de **cessão de exploração** apresentada pela Antarr Sustainable Productive Forest, S.A. a 13 de agosto de 2026.
 
-**Página:** https://rsorero.github.io/baldio-trapa/ (abre na língua do navegador)
+**Página:** https://baldio-trapa.pages.dev/ (abre na língua do navegador)
 
-- Português: https://rsorero.github.io/baldio-trapa/pt/
-- English: https://rsorero.github.io/baldio-trapa/en/
+- Português: https://baldio-trapa.pages.dev/pt/
+- English: https://baldio-trapa.pages.dev/en/
 
 Cada página tem um botão para mudar de língua, que mantém a mesma secção.
 
@@ -13,7 +13,7 @@ O botão **Procurar** (lupa, na barra dos separadores; atalho `/` ou Ctrl+K) pro
 
 ### Ligações diretas e partilha
 
-Cada separador e cada secção tem uma ligação direta, igual nas duas línguas (só muda `/pt/` ou `/en/`). Por exemplo, https://rsorero.github.io/baldio-trapa/pt/#delegation abre o separador «Quem decide» na secção sobre a delegação.
+Cada separador e cada secção tem uma ligação direta, igual nas duas línguas (só muda `/pt/` ou `/en/`). Por exemplo, https://baldio-trapa.pages.dev/pt/#delegation abre o separador «Quem decide» na secção sobre a delegação.
 
 - Ao lado de cada título há um botão de ligação 🔗: no telemóvel abre o menu de partilha; no computador copia a ligação.
 - O botão **Partilhar**, em baixo à direita, partilha a parte que está a ver por WhatsApp, Facebook ou email, ou copia a ligação.
@@ -87,4 +87,4 @@ Se encontrar um erro ou tiver informação nova (atas, contrato, mapas), abra um
 
 ## English summary
 
-An information page for the commoners of the **Santa Cruz da Trapa baldio** (common land in São Pedro do Sul, Portugal). It covers Antarr's proposal of 13 August 2026 to take 365 ha of the baldio under an 80-year operating lease, at an initial rent of €7,500 a year, together with a forest plan. It brings together the proposal's terms, the relevant law (Lei 75/2017), a list of questions for the commoners' assembly, maps and sources. The proposal area on the map is an approximate georeference, about ±50 m. The page is available in Portuguese (https://rsorero.github.io/baldio-trapa/pt/) and English (https://rsorero.github.io/baldio-trapa/en/). This is not legal advice.
+An information page for the commoners of the **Santa Cruz da Trapa baldio** (common land in São Pedro do Sul, Portugal). It covers Antarr's proposal of 13 August 2026 to take 365 ha of the baldio under an 80-year operating lease, at an initial rent of €7,500 a year, together with a forest plan. It brings together the proposal's terms, the relevant law (Lei 75/2017), a list of questions for the commoners' assembly, maps and sources. The proposal area on the map is an approximate georeference, about ±50 m. The page is available in Portuguese (https://baldio-trapa.pages.dev/pt/) and English (https://baldio-trapa.pages.dev/en/). This is not legal advice.
