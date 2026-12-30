@@ -24,18 +24,20 @@ LANGS = ("pt", "en")
 BASE_URL = "https://baldio-trapa.pages.dev/"
 
 # The six tabs always get a share page. Add a section id here to give it one too.
-SECTIONS = ["convene", "letter", "delegation", "questions", "map", "law-2026"]
+SECTIONS = ["convene", "letter", "letter-suspend", "delegation", "questions", "map", "law-2026"]
 
 # Preview text normally comes from the page itself. These sections open with a
 # form, a note or a map instead of a summary, so their text is written here.
 DESCRIPTIONS = {
     "pt": {
         "letter": "Modelo de carta, pronto a copiar, para pedir à Junta e à Mesa as atas, o acordo de delegação, a proposta da Antarr e a minuta do contrato.",
+        "letter-suspend": "Carta de moradores à Junta, para assinar: pede a minuta do contrato, os documentos e a ata de 31 out., e que nada seja assinado antes de haver respostas.",
         "questions": "Perguntas sobre a proposta da Antarr para levar às reuniões, organizadas pelo momento em que fazem sentido.",
         "map": "Mapas com a área aproximada da proposta da Antarr em Santa Cruz da Trapa e o plano para Carvalhais. Só o mapa do contrato é oficial.",
     },
     "en": {
         "letter": "A letter, ready to copy, asking the Junta and the Mesa for the minutes, the delegation agreement, Antarr's proposal and the draft contract.",
+        "letter-suspend": "A residents' letter to the Junta, for signing: it asks for the draft contract, the documents and the 31 Oct minutes, and for nothing to be signed before there are answers.",
         "questions": "Questions about Antarr's proposal to bring to meetings, organised by when they matter.",
         "map": "Maps of the approximate area of Antarr's proposal in Santa Cruz da Trapa and the plan for Carvalhais. Only the contract's map is official.",
     },
